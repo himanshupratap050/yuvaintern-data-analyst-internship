@@ -1,0 +1,9 @@
+ID,Risk,Category,Evidence,Likelihood,Impact,Score,Rating
+R1,Daily price shock,Market,A fall of 2% or more happened on 5.3% of days; worst day -8.4%.,3,3,9,Medium
+R2,Short-term sell-off,Market,A 5-day fall of 5% or more happened on 4.5% of days; worst 5-day fall -14.7%.,2,4,8,Medium
+R3,Drawdown,Market,The stock spent 37.3% of days more than 10% below its peak; maximum drawdown -31.7%.,5,5,25,High
+R4,High-volatility regime,Market,30-day volatility was above 25% on 16.3% of days; worst 21-day fall -20.5%.,4,5,20,High
+R5,Overnight gap,Event,The stock opened 2% or more below the previous close on 1.7% of days; worst gap -8.7%.,2,3,6,Low
+R6,Low liquidity,Liquidity,Volume was below half of its 20-day average on 5.5% of days (spikes above 2x on 3.4%).,3,2,6,Low
+R7,Data quality,Operational,2 rows with zero volume (0.16% of rows); data depends on one free source (Yahoo Finance).,1,2,2,Low
+R8,Forecast / model error,Model,The real price left a normal 95% range after 30 days in 7.5% of cases (expected 5%); worst 30-day fall -21.4%.,3,5,15,High

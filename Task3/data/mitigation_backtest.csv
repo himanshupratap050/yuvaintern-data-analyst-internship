@@ -1,0 +1,4 @@
+,CAGR (%),Annual volatility (%),Max drawdown (%),"VaR 99% (1 day, %)",Average exposure (%),Return per unit of risk
+Buy and hold,4.34,20.24,-31.74,3.34,100.0,0.21
+200-day trend filter,4.19,15.06,-16.51,2.75,63.61,0.28
+Volatility target (20%),3.65,18.52,-29.58,3.09,93.25,0.2
