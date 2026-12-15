@@ -1,0 +1,8 @@
+ID,Hypothesis (H0),Test,Statistic,p-value,Holm p-value,Decision (alpha 0.05),After Holm,Effect size
+H1,Mean daily return = 0,One-sample t-test,t = 0.66,0.5109,1.0000,Fail to reject H0,Fail to reject H0,Cohen's d = 0.019
+H2,Returns are normally distributed,Jarque-Bera,JB = 1399.6,< 0.0001,< 0.0001,Reject H0,Reject H0,excess kurtosis = 5.24
+H3,Mean return is equal on all weekdays,One-way ANOVA,F = 0.25,0.9074,1.0000,Fail to reject H0,Fail to reject H0,eta-squared = 0.0008
+H4,Moves are not bigger in results months,Mann-Whitney U (one-sided),"U = 187,108",0.0017,0.0066,Reject H0,Reject H0,prob. of superiority = 0.551
+H5,Returns have no autocorrelation,Ljung-Box (10 lags),Q = 16.89,0.0768,0.2304,Fail to reject H0,Fail to reject H0,max |ACF| = 0.075
+H6,Squared returns have no autocorrelation,Ljung-Box (10 lags),Q = 68.6,< 0.0001,< 0.0001,Reject H0,Reject H0,max |ACF| = 0.141
+H7,Volume and size of move are not related,Spearman (one-sided),rho = 0.226,< 0.0001,< 0.0001,Reject H0,Reject H0,rho = 0.226
